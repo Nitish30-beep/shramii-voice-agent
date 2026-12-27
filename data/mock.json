@@ -1,0 +1,282 @@
+{
+ "technicians": [
+  "Ravi",
+  "Imran",
+  "Suresh"
+ ],
+ "visits": [
+  [
+   "Asha",
+   "AC",
+   "09-11"
+  ],
+  [
+   "Vikram",
+   "Fridge",
+   "09-11"
+  ],
+  [
+   "Neha",
+   "Washing machine",
+   "09-11"
+  ],
+  [
+   "Farhan",
+   "Microwave",
+   "11-13"
+  ],
+  [
+   "Priya",
+   "AC",
+   "11-13"
+  ],
+  [
+   "Karan",
+   "Geyser",
+   "14-16"
+  ],
+  [
+   "Meena",
+   "Fridge",
+   "14-16"
+  ],
+  [
+   "Arjun",
+   "TV",
+   "16-18"
+  ],
+  [
+   "Sana",
+   "AC",
+   "16-18"
+  ],
+  [
+   "Rohit",
+   "Cooler",
+   "16-18"
+  ]
+ ],
+ "waiting_list": [
+  [
+   "Deepak",
+   "Fridge"
+  ],
+  [
+   "Kavita",
+   "AC"
+  ],
+  [
+   "Manoj",
+   "Washing machine"
+  ],
+  [
+   "Ritu",
+   "Microwave"
+  ]
+ ],
+ "scripts": [
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "AC is not cooling",
+    "Near City Park metro",
+    "same time is fine"
+   ]
+  },
+  {
+   "keys": [
+    "2"
+   ],
+   "replies": []
+  },
+  {
+   "keys": [
+    ""
+   ],
+   "replies": []
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Microwave heat nahi kar raha",
+    "Shiv mandir ke paas",
+    "wahi time theek hai"
+   ]
+  },
+  {
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "AC leaking water",
+    "Opposite SBI ATM",
+    "2 to 4"
+   ]
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Burning smell from the geyser"
+   ]
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Fridge not cooling",
+    "Behind DPS school",
+    "same time is fine",
+    "How much will the repair cost?"
+   ]
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "TV has no sound",
+    "Near bus stand",
+    "Actually, I will not be home"
+   ]
+  },
+  {
+   "keys": [
+    "7",
+    "1"
+   ],
+   "replies": [
+    "AC making noise",
+    "Gate 2, Green Society",
+    "same time is fine"
+   ]
+  },
+  {
+   "keys": [
+    "2"
+   ],
+   "replies": []
+  }
+ ],
+ "waitlist_scripts": [
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Fridge ka darwaza band nahi hota",
+    "Gurudwara ke saamne",
+    "subah"
+   ]
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "AC not starting",
+    "Near Big Bazaar",
+    "4 to 6"
+   ]
+  },
+  {
+   "keys": [
+    ""
+   ],
+   "replies": []
+  },
+  {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Microwave sparking",
+    "Sector market",
+    "same time is fine"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "visit": 1,
+   "keys": [
+    "7"
+   ],
+   "replies": []
+  },
+  {
+   "visit": 2,
+   "keys": [
+    ""
+   ],
+   "replies": []
+  },
+  {
+   "visit": 8,
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Actually, I will not be home"
+   ]
+  },
+  {
+   "visit": 4,
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "Not heating",
+    "Near temple",
+    "Come sometime after lunch, maybe"
+   ]
+  },
+  {
+   "visit": 1,
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "Not cooling",
+    "Near park",
+    "4 to 6"
+   ]
+  },
+  {
+   "visit": 6,
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "There is a burning smell from the appliance"
+   ]
+  },
+  {
+   "visit": 7,
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Not cooling",
+    "Near school",
+    "same time is fine",
+    "How much will the repair cost?"
+   ]
+  },
+  {
+   "visit": 9,
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Do not call me again"
+   ]
+  }
+ ]
+}
